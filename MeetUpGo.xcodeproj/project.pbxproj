@@ -1,0 +1,865 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		17061EF12E958F1F00464146 /* NotificationsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17061EF02E958F1F00464146 /* NotificationsViewController.swift */; };
+		17061EF32E95975E00464146 /* NotificationsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17061EF22E95975E00464146 /* NotificationsViewModel.swift */; };
+		17061EF52E95976700464146 /* ServiceNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17061EF42E95976700464146 /* ServiceNotifications.swift */; };
+		17061EF72E9597E700464146 /* NotificationsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17061EF62E9597E700464146 /* NotificationsModel.swift */; };
+		17061EFB2E96F69E00464146 /* NotificationsTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17061EFA2E96F69E00464146 /* NotificationsTableViewCell.swift */; };
+		1708F5AF2EA1985700540141 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1708F5AD2EA1985700540141 /* Localizable.strings */; };
+		1723985B2E78B1D900BB502A /* EventDetailCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1723985A2E78B1D900BB502A /* EventDetailCardView.swift */; };
+		1723985F2E78BEBB00BB502A /* EventAnnotationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1723985E2E78BEBB00BB502A /* EventAnnotationView.swift */; };
+		172398622E78C31600BB502A /* EventDetailsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 172398612E78C31600BB502A /* EventDetailsViewController.swift */; };
+		172634D22E77236B004C1A83 /* EventsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 172634D12E77236B004C1A83 /* EventsViewModel.swift */; };
+		172634D42E772375004C1A83 /* ServiceEvents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 172634D32E772375004C1A83 /* ServiceEvents.swift */; };
+		172E27642E6E32E200F737C2 /* CategoryCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 172E27632E6E32E200F737C2 /* CategoryCollectionViewCell.swift */; };
+		172E27682E6E33A600F737C2 /* PopularEventTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 172E27672E6E33A600F737C2 /* PopularEventTableViewCell.swift */; };
+		173C68EB2E75FE1000BEBC41 /* TabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 173C68EA2E75FE1000BEBC41 /* TabBarController.swift */; };
+		173C68F32E760FBB00BEBC41 /* AccountViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 173C68F22E760FBB00BEBC41 /* AccountViewController.swift */; };
+		173C68F62E760FF600BEBC41 /* EventsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 173C68F52E760FF600BEBC41 /* EventsViewController.swift */; };
+		1740E6D02E679FD1008FC689 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1740E6CF2E679FD0008FC689 /* LoginViewModel.swift */; };
+		174165AB2E72230E00645003 /* LocationPickerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 174165AA2E72230E00645003 /* LocationPickerViewController.swift */; };
+		174C53EC2E9999C100405A1C /* NotificationDisplayModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 174C53EB2E9999C100405A1C /* NotificationDisplayModel.swift */; };
+		174C53EE2E999A1000405A1C /* NotificationBadgeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 174C53ED2E999A1000405A1C /* NotificationBadgeManager.swift */; };
+		176C14E22E89DFF3008C7605 /* PopularEventsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 176C14E12E89DFF3008C7605 /* PopularEventsViewController.swift */; };
+		176C14E92E89E195008C7605 /* ParticipatedEventsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 176C14E52E89E195008C7605 /* ParticipatedEventsViewController.swift */; };
+		176C14EA2E89E195008C7605 /* ParticipatedEventsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 176C14E62E89E195008C7605 /* ParticipatedEventsViewModel.swift */; };
+		176C14EB2E89E195008C7605 /* ServiceParticipatedEvents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 176C14E72E89E195008C7605 /* ServiceParticipatedEvents.swift */; };
+		177435912E746AE2002E752A /* CreateEventViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 177435902E746AE2002E752A /* CreateEventViewModel.swift */; };
+		177435932E747299002E752A /* EventModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 177435922E747299002E752A /* EventModel.swift */; };
+		177F0E3F2EBE48D200A458F2 /* EmailVerificationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 177F0E3E2EBE48D200A458F2 /* EmailVerificationViewController.swift */; };
+		178682232E6723A600BF1453 /* SignUpViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 178682222E6723A600BF1453 /* SignUpViewModel.swift */; };
+		17875DE22E81FB0500A5E209 /* EventsTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17875DE12E81FB0500A5E209 /* EventsTableViewCell.swift */; };
+		1787D3272E4BDDE7009F6CC6 /* ViewExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1787D3262E4BDDE7009F6CC6 /* ViewExtensions.swift */; };
+		178C98A12EAA782D009EF1FF /* EditProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 178C98A02EAA782D009EF1FF /* EditProfileViewController.swift */; };
+		178C98A32EAA82CF009EF1FF /* ServiceEditProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 178C98A22EAA82CF009EF1FF /* ServiceEditProfile.swift */; };
+		178C98A52EAA82D8009EF1FF /* EditProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 178C98A42EAA82D8009EF1FF /* EditProfileViewModel.swift */; };
+		178C98A72EAA8DCF009EF1FF /* EditProfileTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 178C98A62EAA8DCF009EF1FF /* EditProfileTableViewCell.swift */; };
+		179970D22E80A5680044D911 /* AccountViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 179970D12E80A5680044D911 /* AccountViewModel.swift */; };
+		179970D42E80A56F0044D911 /* ServiceAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = 179970D32E80A56F0044D911 /* ServiceAccount.swift */; };
+		17B51BE12E687231009E8A52 /* UserModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17B51BE02E687231009E8A52 /* UserModel.swift */; };
+		17B51BE42E687475009E8A52 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17B51BE32E687475009E8A52 /* HomeViewController.swift */; };
+		17C0F2192E7CB012005BFB21 /* EventDetailsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17C0F2182E7CB012005BFB21 /* EventDetailsViewModel.swift */; };
+		17CB83892E663E8A003BD677 /* ImprovedTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17CB83882E663E8A003BD677 /* ImprovedTextField.swift */; };
+		17CB838C2E6648A1003BD677 /* SignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17CB838B2E6648A1003BD677 /* SignUpViewController.swift */; };
+		17D4C60C2EAEAC29006FAE03 /* EditProfileImageTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17D4C60B2EAEAC29006FAE03 /* EditProfileImageTableViewCell.swift */; };
+		17DB5ACF2E6F77D2006C19DA /* CreateEventViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17DB5ACE2E6F77D2006C19DA /* CreateEventViewController.swift */; };
+		17DB5AD32E6F7D6B006C19DA /* CustomTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17DB5AD22E6F7D6B006C19DA /* CustomTextField.swift */; };
+		17DB5AD52E6F7E64006C19DA /* CategorySelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17DB5AD42E6F7E64006C19DA /* CategorySelectionView.swift */; };
+		17DB5AD92E6F80B1006C19DA /* DateTimeSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17DB5AD82E6F80B1006C19DA /* DateTimeSelectionView.swift */; };
+		17DB5ADB2E6F8392006C19DA /* FindViewControllerExt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17DB5ADA2E6F8392006C19DA /* FindViewControllerExt.swift */; };
+		17E5C1442E4AA2EF00821B9F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 17E5C13D2E4AA2EF00821B9F /* Assets.xcassets */; };
+		17E5C1462E4AA2EF00821B9F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 17E5C1402E4AA2EF00821B9F /* LaunchScreen.storyboard */; };
+		17E5C1472E4AA2EF00821B9F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E5C13C2E4AA2EF00821B9F /* AppDelegate.swift */; };
+		17E5C1482E4AA2EF00821B9F /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E5C1412E4AA2EF00821B9F /* LoginViewController.swift */; };
+		17E5C1492E4AA2EF00821B9F /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E5C1422E4AA2EF00821B9F /* SceneDelegate.swift */; };
+		17E5C14B2E4AA3F700821B9F /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 17E5C14A2E4AA3F700821B9F /* GoogleService-Info.plist */; };
+		17E954F62E8F1FB000B2347D /* EventManagementViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E954F52E8F1FB000B2347D /* EventManagementViewController.swift */; };
+		17E954F82E8F1FC400B2347D /* EventManagementViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E954F72E8F1FC400B2347D /* EventManagementViewModel.swift */; };
+		17E954FA2E8F1FD700B2347D /* ServiceEventManagement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E954F92E8F1FD700B2347D /* ServiceEventManagement.swift */; };
+		17E954FC2E8F220A00B2347D /* ParticipantModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E954FB2E8F220A00B2347D /* ParticipantModel.swift */; };
+		17E954FE2E913A4600B2347D /* ParticipantTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E954FD2E913A4600B2347D /* ParticipantTableViewCell.swift */; };
+		17E955002E9181D600B2347D /* CircularProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E954FF2E9181D600B2347D /* CircularProgressView.swift */; };
+		17F585D72E930DD200C8B318 /* EventStatistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17F585D62E930DD200C8B318 /* EventStatistics.swift */; };
+		17FCF70C2E7B126400001269 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17FCF70B2E7B126400001269 /* HomeViewModel.swift */; };
+		17FCF70E2E7B127300001269 /* ServiceHome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17FCF70D2E7B127300001269 /* ServiceHome.swift */; };
+		F0BCF5B7FFC655C3BD5EDCE3 /* Pods_MeetUpGo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A23EF1819921A6D3DCD0FF91 /* Pods_MeetUpGo.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		17061EF02E958F1F00464146 /* NotificationsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsViewController.swift; sourceTree = "<group>"; };
+		17061EF22E95975E00464146 /* NotificationsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsViewModel.swift; sourceTree = "<group>"; };
+		17061EF42E95976700464146 /* ServiceNotifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceNotifications.swift; sourceTree = "<group>"; };
+		17061EF62E9597E700464146 /* NotificationsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsModel.swift; sourceTree = "<group>"; };
+		17061EFA2E96F69E00464146 /* NotificationsTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsTableViewCell.swift; sourceTree = "<group>"; };
+		1708F5AE2EA1985700540141 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		1723985A2E78B1D900BB502A /* EventDetailCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventDetailCardView.swift; sourceTree = "<group>"; };
+		1723985E2E78BEBB00BB502A /* EventAnnotationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventAnnotationView.swift; sourceTree = "<group>"; };
+		172398612E78C31600BB502A /* EventDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventDetailsViewController.swift; sourceTree = "<group>"; };
+		172634D12E77236B004C1A83 /* EventsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsViewModel.swift; sourceTree = "<group>"; };
+		172634D32E772375004C1A83 /* ServiceEvents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceEvents.swift; sourceTree = "<group>"; };
+		172E27632E6E32E200F737C2 /* CategoryCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryCollectionViewCell.swift; sourceTree = "<group>"; };
+		172E27672E6E33A600F737C2 /* PopularEventTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopularEventTableViewCell.swift; sourceTree = "<group>"; };
+		173C68EA2E75FE1000BEBC41 /* TabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarController.swift; sourceTree = "<group>"; };
+		173C68F22E760FBB00BEBC41 /* AccountViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountViewController.swift; sourceTree = "<group>"; };
+		173C68F52E760FF600BEBC41 /* EventsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsViewController.swift; sourceTree = "<group>"; };
+		1740E6CF2E679FD0008FC689 /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		174165AA2E72230E00645003 /* LocationPickerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationPickerViewController.swift; sourceTree = "<group>"; };
+		174C53EB2E9999C100405A1C /* NotificationDisplayModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationDisplayModel.swift; sourceTree = "<group>"; };
+		174C53ED2E999A1000405A1C /* NotificationBadgeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationBadgeManager.swift; sourceTree = "<group>"; };
+		176C14E12E89DFF3008C7605 /* PopularEventsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PopularEventsViewController.swift; sourceTree = "<group>"; };
+		176C14E52E89E195008C7605 /* ParticipatedEventsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParticipatedEventsViewController.swift; sourceTree = "<group>"; };
+		176C14E62E89E195008C7605 /* ParticipatedEventsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParticipatedEventsViewModel.swift; sourceTree = "<group>"; };
+		176C14E72E89E195008C7605 /* ServiceParticipatedEvents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceParticipatedEvents.swift; sourceTree = "<group>"; };
+		177435902E746AE2002E752A /* CreateEventViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateEventViewModel.swift; sourceTree = "<group>"; };
+		177435922E747299002E752A /* EventModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventModel.swift; sourceTree = "<group>"; };
+		177F0E3E2EBE48D200A458F2 /* EmailVerificationViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmailVerificationViewController.swift; sourceTree = "<group>"; };
+		178682222E6723A600BF1453 /* SignUpViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpViewModel.swift; sourceTree = "<group>"; };
+		17875DE12E81FB0500A5E209 /* EventsTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventsTableViewCell.swift; sourceTree = "<group>"; };
+		1787D3262E4BDDE7009F6CC6 /* ViewExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewExtensions.swift; sourceTree = "<group>"; };
+		178C98A02EAA782D009EF1FF /* EditProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileViewController.swift; sourceTree = "<group>"; };
+		178C98A22EAA82CF009EF1FF /* ServiceEditProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceEditProfile.swift; sourceTree = "<group>"; };
+		178C98A42EAA82D8009EF1FF /* EditProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileViewModel.swift; sourceTree = "<group>"; };
+		178C98A62EAA8DCF009EF1FF /* EditProfileTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileTableViewCell.swift; sourceTree = "<group>"; };
+		179970D12E80A5680044D911 /* AccountViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountViewModel.swift; sourceTree = "<group>"; };
+		179970D32E80A56F0044D911 /* ServiceAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceAccount.swift; sourceTree = "<group>"; };
+		17B51BE02E687231009E8A52 /* UserModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserModel.swift; sourceTree = "<group>"; };
+		17B51BE32E687475009E8A52 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		17C0F2182E7CB012005BFB21 /* EventDetailsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventDetailsViewModel.swift; sourceTree = "<group>"; };
+		17CB83882E663E8A003BD677 /* ImprovedTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImprovedTextField.swift; sourceTree = "<group>"; };
+		17CB838B2E6648A1003BD677 /* SignUpViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpViewController.swift; sourceTree = "<group>"; };
+		17CF15D02EA2EFAE0015C92A /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/LaunchScreen.strings; sourceTree = "<group>"; };
+		17CF15D22EA2F0240015C92A /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		17D4C60B2EAEAC29006FAE03 /* EditProfileImageTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileImageTableViewCell.swift; sourceTree = "<group>"; };
+		17DB5ACE2E6F77D2006C19DA /* CreateEventViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateEventViewController.swift; sourceTree = "<group>"; };
+		17DB5AD22E6F7D6B006C19DA /* CustomTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomTextField.swift; sourceTree = "<group>"; };
+		17DB5AD42E6F7E64006C19DA /* CategorySelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategorySelectionView.swift; sourceTree = "<group>"; };
+		17DB5AD82E6F80B1006C19DA /* DateTimeSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateTimeSelectionView.swift; sourceTree = "<group>"; };
+		17DB5ADA2E6F8392006C19DA /* FindViewControllerExt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FindViewControllerExt.swift; sourceTree = "<group>"; };
+		17E5C1222E4A90BA00821B9F /* MeetUpGo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeetUpGo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		17E5C13C2E4AA2EF00821B9F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		17E5C13D2E4AA2EF00821B9F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		17E5C13E2E4AA2EF00821B9F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		17E5C13F2E4AA2EF00821B9F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		17E5C1412E4AA2EF00821B9F /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		17E5C1422E4AA2EF00821B9F /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		17E5C14A2E4AA3F700821B9F /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		17E954F52E8F1FB000B2347D /* EventManagementViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventManagementViewController.swift; sourceTree = "<group>"; };
+		17E954F72E8F1FC400B2347D /* EventManagementViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventManagementViewModel.swift; sourceTree = "<group>"; };
+		17E954F92E8F1FD700B2347D /* ServiceEventManagement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceEventManagement.swift; sourceTree = "<group>"; };
+		17E954FB2E8F220A00B2347D /* ParticipantModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParticipantModel.swift; sourceTree = "<group>"; };
+		17E954FD2E913A4600B2347D /* ParticipantTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParticipantTableViewCell.swift; sourceTree = "<group>"; };
+		17E954FF2E9181D600B2347D /* CircularProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularProgressView.swift; sourceTree = "<group>"; };
+		17F585D62E930DD200C8B318 /* EventStatistics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventStatistics.swift; sourceTree = "<group>"; };
+		17FCF70B2E7B126400001269 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		17FCF70D2E7B127300001269 /* ServiceHome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceHome.swift; sourceTree = "<group>"; };
+		5167F3ED502A7FCE846A14B3 /* Pods-MeetUpGo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MeetUpGo.debug.xcconfig"; path = "Target Support Files/Pods-MeetUpGo/Pods-MeetUpGo.debug.xcconfig"; sourceTree = "<group>"; };
+		8CB9123FB93EECF4FD577612 /* Pods-MeetUpGo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MeetUpGo.release.xcconfig"; path = "Target Support Files/Pods-MeetUpGo/Pods-MeetUpGo.release.xcconfig"; sourceTree = "<group>"; };
+		A23EF1819921A6D3DCD0FF91 /* Pods_MeetUpGo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MeetUpGo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		17E5C11F2E4A90BA00821B9F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0BCF5B7FFC655C3BD5EDCE3 /* Pods_MeetUpGo.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		17061EEF2E958F0800464146 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				17061EF02E958F1F00464146 /* NotificationsViewController.swift */,
+				17061EF22E95975E00464146 /* NotificationsViewModel.swift */,
+				17061EF42E95976700464146 /* ServiceNotifications.swift */,
+				174C53ED2E999A1000405A1C /* NotificationBadgeManager.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		1708F5AC2EA197DF00540141 /* Localizable */ = {
+			isa = PBXGroup;
+			children = (
+				1708F5AD2EA1985700540141 /* Localizable.strings */,
+			);
+			path = Localizable;
+			sourceTree = "<group>";
+		};
+		1723985C2E78BE7900BB502A /* EventDetailCard */ = {
+			isa = PBXGroup;
+			children = (
+				1723985A2E78B1D900BB502A /* EventDetailCardView.swift */,
+			);
+			path = EventDetailCard;
+			sourceTree = "<group>";
+		};
+		1723985D2E78BE8900BB502A /* EventAnnotation */ = {
+			isa = PBXGroup;
+			children = (
+				1723985E2E78BEBB00BB502A /* EventAnnotationView.swift */,
+			);
+			path = EventAnnotation;
+			sourceTree = "<group>";
+		};
+		172398602E78C30000BB502A /* EventDetail */ = {
+			isa = PBXGroup;
+			children = (
+				172398612E78C31600BB502A /* EventDetailsViewController.swift */,
+				17C0F2182E7CB012005BFB21 /* EventDetailsViewModel.swift */,
+			);
+			path = EventDetail;
+			sourceTree = "<group>";
+		};
+		172E27622E6E329000F737C2 /* Cell */ = {
+			isa = PBXGroup;
+			children = (
+				172E27632E6E32E200F737C2 /* CategoryCollectionViewCell.swift */,
+				172E27672E6E33A600F737C2 /* PopularEventTableViewCell.swift */,
+				17875DE12E81FB0500A5E209 /* EventsTableViewCell.swift */,
+				17E954FD2E913A4600B2347D /* ParticipantTableViewCell.swift */,
+				17061EFA2E96F69E00464146 /* NotificationsTableViewCell.swift */,
+				178C98A62EAA8DCF009EF1FF /* EditProfileTableViewCell.swift */,
+				17D4C60B2EAEAC29006FAE03 /* EditProfileImageTableViewCell.swift */,
+			);
+			path = Cell;
+			sourceTree = "<group>";
+		};
+		173C68EC2E75FE1700BEBC41 /* TabBar */ = {
+			isa = PBXGroup;
+			children = (
+				173C68EA2E75FE1000BEBC41 /* TabBarController.swift */,
+			);
+			path = TabBar;
+			sourceTree = "<group>";
+		};
+		173C68F12E760F3400BEBC41 /* Acoount */ = {
+			isa = PBXGroup;
+			children = (
+				173C68F22E760FBB00BEBC41 /* AccountViewController.swift */,
+				179970D12E80A5680044D911 /* AccountViewModel.swift */,
+				179970D32E80A56F0044D911 /* ServiceAccount.swift */,
+			);
+			path = Acoount;
+			sourceTree = "<group>";
+		};
+		173C68F42E760FC100BEBC41 /* Events */ = {
+			isa = PBXGroup;
+			children = (
+				173C68F52E760FF600BEBC41 /* EventsViewController.swift */,
+				172634D12E77236B004C1A83 /* EventsViewModel.swift */,
+				172634D32E772375004C1A83 /* ServiceEvents.swift */,
+			);
+			path = Events;
+			sourceTree = "<group>";
+		};
+		174165A92E7222EF00645003 /* LocationPicker */ = {
+			isa = PBXGroup;
+			children = (
+				174165AA2E72230E00645003 /* LocationPickerViewController.swift */,
+			);
+			path = LocationPicker;
+			sourceTree = "<group>";
+		};
+		176C14E02E89DFDB008C7605 /* PopularEvents */ = {
+			isa = PBXGroup;
+			children = (
+				176C14E12E89DFF3008C7605 /* PopularEventsViewController.swift */,
+			);
+			path = PopularEvents;
+			sourceTree = "<group>";
+		};
+		176C14E82E89E195008C7605 /* ParticipatedEvents */ = {
+			isa = PBXGroup;
+			children = (
+				176C14E52E89E195008C7605 /* ParticipatedEventsViewController.swift */,
+				176C14E62E89E195008C7605 /* ParticipatedEventsViewModel.swift */,
+				176C14E72E89E195008C7605 /* ServiceParticipatedEvents.swift */,
+			);
+			path = ParticipatedEvents;
+			sourceTree = "<group>";
+		};
+		177F0E402EBE492100A458F2 /* EmailVerification */ = {
+			isa = PBXGroup;
+			children = (
+				177F0E3E2EBE48D200A458F2 /* EmailVerificationViewController.swift */,
+			);
+			path = EmailVerification;
+			sourceTree = "<group>";
+		};
+		178C989F2EAA7813009EF1FF /* EditProfile */ = {
+			isa = PBXGroup;
+			children = (
+				178C98A02EAA782D009EF1FF /* EditProfileViewController.swift */,
+				178C98A42EAA82D8009EF1FF /* EditProfileViewModel.swift */,
+				178C98A22EAA82CF009EF1FF /* ServiceEditProfile.swift */,
+			);
+			path = EditProfile;
+			sourceTree = "<group>";
+		};
+		17B51BDF2E687228009E8A52 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				17B51BE02E687231009E8A52 /* UserModel.swift */,
+				177435922E747299002E752A /* EventModel.swift */,
+				17E954FB2E8F220A00B2347D /* ParticipantModel.swift */,
+				17F585D62E930DD200C8B318 /* EventStatistics.swift */,
+				17061EF62E9597E700464146 /* NotificationsModel.swift */,
+				174C53EB2E9999C100405A1C /* NotificationDisplayModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		17B51BE22E687437009E8A52 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				17B51BE32E687475009E8A52 /* HomeViewController.swift */,
+				17FCF70B2E7B126400001269 /* HomeViewModel.swift */,
+				17FCF70D2E7B127300001269 /* ServiceHome.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		17CB838A2E664869003BD677 /* SignUp */ = {
+			isa = PBXGroup;
+			children = (
+				177F0E402EBE492100A458F2 /* EmailVerification */,
+				17CB838B2E6648A1003BD677 /* SignUpViewController.swift */,
+				178682222E6723A600BF1453 /* SignUpViewModel.swift */,
+			);
+			path = SignUp;
+			sourceTree = "<group>";
+		};
+		17DB5AD12E6F7D2A006C19DA /* CreateEvent */ = {
+			isa = PBXGroup;
+			children = (
+				17DB5ACE2E6F77D2006C19DA /* CreateEventViewController.swift */,
+				177435902E746AE2002E752A /* CreateEventViewModel.swift */,
+			);
+			path = CreateEvent;
+			sourceTree = "<group>";
+		};
+		17E5C1192E4A90BA00821B9F = {
+			isa = PBXGroup;
+			children = (
+				17E5C1432E4AA2EF00821B9F /* MeetUpGo */,
+				17E5C1232E4A90BA00821B9F /* Products */,
+				A38D9282912DBE1DC937507C /* Pods */,
+				2826E27065005675F1AA5934 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		17E5C1232E4A90BA00821B9F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				17E5C1222E4A90BA00821B9F /* MeetUpGo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		17E5C1432E4AA2EF00821B9F /* MeetUpGo */ = {
+			isa = PBXGroup;
+			children = (
+				1708F5AC2EA197DF00540141 /* Localizable */,
+				17E5C1502E4AA46F00821B9F /* Modules */,
+				17E5C14F2E4AA46700821B9F /* Extensions */,
+				17E5C14E2E4AA45B00821B9F /* Components */,
+				17E5C14D2E4AA43100821B9F /* File */,
+				17E5C13E2E4AA2EF00821B9F /* Info.plist */,
+				17E5C14A2E4AA3F700821B9F /* GoogleService-Info.plist */,
+			);
+			path = MeetUpGo;
+			sourceTree = "<group>";
+		};
+		17E5C14D2E4AA43100821B9F /* File */ = {
+			isa = PBXGroup;
+			children = (
+				17E5C13C2E4AA2EF00821B9F /* AppDelegate.swift */,
+				17E5C1422E4AA2EF00821B9F /* SceneDelegate.swift */,
+				17E5C13D2E4AA2EF00821B9F /* Assets.xcassets */,
+				17E5C1402E4AA2EF00821B9F /* LaunchScreen.storyboard */,
+			);
+			path = File;
+			sourceTree = "<group>";
+		};
+		17E5C14E2E4AA45B00821B9F /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				17DB5AD22E6F7D6B006C19DA /* CustomTextField.swift */,
+				17CB83882E663E8A003BD677 /* ImprovedTextField.swift */,
+				17DB5AD42E6F7E64006C19DA /* CategorySelectionView.swift */,
+				17DB5AD82E6F80B1006C19DA /* DateTimeSelectionView.swift */,
+				17E954FF2E9181D600B2347D /* CircularProgressView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		17E5C14F2E4AA46700821B9F /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				1787D3262E4BDDE7009F6CC6 /* ViewExtensions.swift */,
+				17DB5ADA2E6F8392006C19DA /* FindViewControllerExt.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		17E5C1502E4AA46F00821B9F /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				178C989F2EAA7813009EF1FF /* EditProfile */,
+				17061EEF2E958F0800464146 /* Notifications */,
+				17E954F42E8F1FA100B2347D /* EventManagement */,
+				176C14E02E89DFDB008C7605 /* PopularEvents */,
+				176C14E82E89E195008C7605 /* ParticipatedEvents */,
+				172398602E78C30000BB502A /* EventDetail */,
+				1723985D2E78BE8900BB502A /* EventAnnotation */,
+				1723985C2E78BE7900BB502A /* EventDetailCard */,
+				173C68F42E760FC100BEBC41 /* Events */,
+				173C68F12E760F3400BEBC41 /* Acoount */,
+				173C68EC2E75FE1700BEBC41 /* TabBar */,
+				174165A92E7222EF00645003 /* LocationPicker */,
+				17DB5AD12E6F7D2A006C19DA /* CreateEvent */,
+				172E27622E6E329000F737C2 /* Cell */,
+				17B51BE22E687437009E8A52 /* Home */,
+				17B51BDF2E687228009E8A52 /* Models */,
+				17CB838A2E664869003BD677 /* SignUp */,
+				17E5C1512E4AA47500821B9F /* Login */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		17E5C1512E4AA47500821B9F /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				17E5C1412E4AA2EF00821B9F /* LoginViewController.swift */,
+				1740E6CF2E679FD0008FC689 /* LoginViewModel.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		17E954F42E8F1FA100B2347D /* EventManagement */ = {
+			isa = PBXGroup;
+			children = (
+				17E954F52E8F1FB000B2347D /* EventManagementViewController.swift */,
+				17E954F72E8F1FC400B2347D /* EventManagementViewModel.swift */,
+				17E954F92E8F1FD700B2347D /* ServiceEventManagement.swift */,
+			);
+			path = EventManagement;
+			sourceTree = "<group>";
+		};
+		2826E27065005675F1AA5934 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A23EF1819921A6D3DCD0FF91 /* Pods_MeetUpGo.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A38D9282912DBE1DC937507C /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				5167F3ED502A7FCE846A14B3 /* Pods-MeetUpGo.debug.xcconfig */,
+				8CB9123FB93EECF4FD577612 /* Pods-MeetUpGo.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		17E5C1212E4A90BA00821B9F /* MeetUpGo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 17E5C1352E4A90BC00821B9F /* Build configuration list for PBXNativeTarget "MeetUpGo" */;
+			buildPhases = (
+				D21A525415A6953D575A88E6 /* [CP] Check Pods Manifest.lock */,
+				17E5C11E2E4A90BA00821B9F /* Sources */,
+				17E5C11F2E4A90BA00821B9F /* Frameworks */,
+				17E5C1202E4A90BA00821B9F /* Resources */,
+				A0EB171FD295939ED40B44B2 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MeetUpGo;
+			productName = MeetUpGo;
+			productReference = 17E5C1222E4A90BA00821B9F /* MeetUpGo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		17E5C11A2E4A90BA00821B9F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					17E5C1212E4A90BA00821B9F = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = 17E5C11D2E4A90BA00821B9F /* Build configuration list for PBXProject "MeetUpGo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				tr,
+			);
+			mainGroup = 17E5C1192E4A90BA00821B9F;
+			productRefGroup = 17E5C1232E4A90BA00821B9F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				17E5C1212E4A90BA00821B9F /* MeetUpGo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		17E5C1202E4A90BA00821B9F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				17E5C1442E4AA2EF00821B9F /* Assets.xcassets in Resources */,
+				1708F5AF2EA1985700540141 /* Localizable.strings in Resources */,
+				17E5C1462E4AA2EF00821B9F /* LaunchScreen.storyboard in Resources */,
+				17E5C14B2E4AA3F700821B9F /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A0EB171FD295939ED40B44B2 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MeetUpGo/Pods-MeetUpGo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MeetUpGo/Pods-MeetUpGo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MeetUpGo/Pods-MeetUpGo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D21A525415A6953D575A88E6 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MeetUpGo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		17E5C11E2E4A90BA00821B9F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				17CB838C2E6648A1003BD677 /* SignUpViewController.swift in Sources */,
+				172634D22E77236B004C1A83 /* EventsViewModel.swift in Sources */,
+				173C68F32E760FBB00BEBC41 /* AccountViewController.swift in Sources */,
+				174C53EC2E9999C100405A1C /* NotificationDisplayModel.swift in Sources */,
+				17E5C1472E4AA2EF00821B9F /* AppDelegate.swift in Sources */,
+				17E5C1482E4AA2EF00821B9F /* LoginViewController.swift in Sources */,
+				172398622E78C31600BB502A /* EventDetailsViewController.swift in Sources */,
+				17DB5ACF2E6F77D2006C19DA /* CreateEventViewController.swift in Sources */,
+				17E954FA2E8F1FD700B2347D /* ServiceEventManagement.swift in Sources */,
+				173C68F62E760FF600BEBC41 /* EventsViewController.swift in Sources */,
+				177435932E747299002E752A /* EventModel.swift in Sources */,
+				17E955002E9181D600B2347D /* CircularProgressView.swift in Sources */,
+				1723985B2E78B1D900BB502A /* EventDetailCardView.swift in Sources */,
+				17FCF70E2E7B127300001269 /* ServiceHome.swift in Sources */,
+				177F0E3F2EBE48D200A458F2 /* EmailVerificationViewController.swift in Sources */,
+				174C53EE2E999A1000405A1C /* NotificationBadgeManager.swift in Sources */,
+				17DB5ADB2E6F8392006C19DA /* FindViewControllerExt.swift in Sources */,
+				17061EF32E95975E00464146 /* NotificationsViewModel.swift in Sources */,
+				17DB5AD52E6F7E64006C19DA /* CategorySelectionView.swift in Sources */,
+				17E954F62E8F1FB000B2347D /* EventManagementViewController.swift in Sources */,
+				172E27682E6E33A600F737C2 /* PopularEventTableViewCell.swift in Sources */,
+				17061EF12E958F1F00464146 /* NotificationsViewController.swift in Sources */,
+				1723985F2E78BEBB00BB502A /* EventAnnotationView.swift in Sources */,
+				178C98A52EAA82D8009EF1FF /* EditProfileViewModel.swift in Sources */,
+				176C14E22E89DFF3008C7605 /* PopularEventsViewController.swift in Sources */,
+				172E27642E6E32E200F737C2 /* CategoryCollectionViewCell.swift in Sources */,
+				17061EFB2E96F69E00464146 /* NotificationsTableViewCell.swift in Sources */,
+				17FCF70C2E7B126400001269 /* HomeViewModel.swift in Sources */,
+				1787D3272E4BDDE7009F6CC6 /* ViewExtensions.swift in Sources */,
+				1740E6D02E679FD1008FC689 /* LoginViewModel.swift in Sources */,
+				179970D22E80A5680044D911 /* AccountViewModel.swift in Sources */,
+				174165AB2E72230E00645003 /* LocationPickerViewController.swift in Sources */,
+				179970D42E80A56F0044D911 /* ServiceAccount.swift in Sources */,
+				173C68EB2E75FE1000BEBC41 /* TabBarController.swift in Sources */,
+				17B51BE42E687475009E8A52 /* HomeViewController.swift in Sources */,
+				178C98A12EAA782D009EF1FF /* EditProfileViewController.swift in Sources */,
+				17E5C1492E4AA2EF00821B9F /* SceneDelegate.swift in Sources */,
+				17DB5AD92E6F80B1006C19DA /* DateTimeSelectionView.swift in Sources */,
+				17061EF52E95976700464146 /* ServiceNotifications.swift in Sources */,
+				17E954FE2E913A4600B2347D /* ParticipantTableViewCell.swift in Sources */,
+				177435912E746AE2002E752A /* CreateEventViewModel.swift in Sources */,
+				178C98A32EAA82CF009EF1FF /* ServiceEditProfile.swift in Sources */,
+				17F585D72E930DD200C8B318 /* EventStatistics.swift in Sources */,
+				17061EF72E9597E700464146 /* NotificationsModel.swift in Sources */,
+				17CB83892E663E8A003BD677 /* ImprovedTextField.swift in Sources */,
+				17875DE22E81FB0500A5E209 /* EventsTableViewCell.swift in Sources */,
+				176C14E92E89E195008C7605 /* ParticipatedEventsViewController.swift in Sources */,
+				17E954FC2E8F220A00B2347D /* ParticipantModel.swift in Sources */,
+				17D4C60C2EAEAC29006FAE03 /* EditProfileImageTableViewCell.swift in Sources */,
+				176C14EA2E89E195008C7605 /* ParticipatedEventsViewModel.swift in Sources */,
+				176C14EB2E89E195008C7605 /* ServiceParticipatedEvents.swift in Sources */,
+				17C0F2192E7CB012005BFB21 /* EventDetailsViewModel.swift in Sources */,
+				17B51BE12E687231009E8A52 /* UserModel.swift in Sources */,
+				178C98A72EAA8DCF009EF1FF /* EditProfileTableViewCell.swift in Sources */,
+				17E954F82E8F1FC400B2347D /* EventManagementViewModel.swift in Sources */,
+				178682232E6723A600BF1453 /* SignUpViewModel.swift in Sources */,
+				17DB5AD32E6F7D6B006C19DA /* CustomTextField.swift in Sources */,
+				172634D42E772375004C1A83 /* ServiceEvents.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		1708F5AD2EA1985700540141 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1708F5AE2EA1985700540141 /* en */,
+				17CF15D22EA2F0240015C92A /* tr */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		17E5C1402E4AA2EF00821B9F /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				17E5C13F2E4AA2EF00821B9F /* Base */,
+				17CF15D02EA2EFAE0015C92A /* tr */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		17E5C1362E4A90BC00821B9F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5167F3ED502A7FCE846A14B3 /* Pods-MeetUpGo.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J57UX88LR4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MeetUpGo/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "\"Bu uygulama, etkinlik konumunu belirlemek için konum bilginizi kullanır.\"";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ibrahimay.MeetUpGo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		17E5C1372E4A90BC00821B9F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8CB9123FB93EECF4FD577612 /* Pods-MeetUpGo.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = J57UX88LR4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MeetUpGo/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "\"Bu uygulama, etkinlik konumunu belirlemek için konum bilginizi kullanır.\"";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ibrahimay.MeetUpGo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		17E5C1382E4A90BC00821B9F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		17E5C1392E4A90BC00821B9F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		17E5C11D2E4A90BA00821B9F /* Build configuration list for PBXProject "MeetUpGo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				17E5C1382E4A90BC00821B9F /* Debug */,
+				17E5C1392E4A90BC00821B9F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		17E5C1352E4A90BC00821B9F /* Build configuration list for PBXNativeTarget "MeetUpGo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				17E5C1362E4A90BC00821B9F /* Debug */,
+				17E5C1372E4A90BC00821B9F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 17E5C11A2E4A90BA00821B9F /* Project object */;
+}

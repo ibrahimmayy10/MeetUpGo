@@ -1,0 +1,370 @@
+"sign_in_button" = "Giriş Yap";
+"welcome_title" = "MeetUpGo' ya Hoş Geldiniz";
+"login_subtitle" = "Hesabınıza giriş yapın";
+"password_placeholder" = "Şifre";
+"no_account_text" = "Hesabın yok mu? ";
+"sign_up_button" = "Kayıt Ol";
+"error_title" = "Hata";
+"fill_all_fields" = "Lütfen tüm alanları doldurun.";
+"ok_button" = "Tamam";
+"try_again" = "Tekrar Dene";
+"invalid_email_error" = "Geçersiz email formatı";
+"wrong_password_error" = "Yanlış şifre";
+"user_not_found_error" = "Kullanıcı bulunamadı";
+"network_error" = "İnternet bağlantınızı kontrol edin";
+"password_too_short" = "Şifre en az %d karakter olmalıdır.";
+"unknown_login_error" = "Bilinmeyen bir hata oluştu.";
+
+"email_already_in_use" = "Bu email adresi zaten kullanılıyor.";
+"weak_password" = "Şifre çok zayıf. En az %d karakter olmalıdır.";
+"invalid_phone_number" = "Eksik veya hatalı telefon numarası girdiniz.";
+"image_upload_failed" = "Fotoğraf yüklenemedi.";
+"user_creation_failed" = "Kullanıcı profili oluşturulamadı.";
+"create_account" = "Hesap oluşturun";
+"photo_hint" = "Profil fotoğrafı eklemek için dokunun";
+"name_placeholder" = "Ad";
+"surname_placeholder" = "Soyad";
+"phone_number" = "Telefon(XXX XXX XX XX)";
+"phone_number_placeholder" = "Telefon";
+"have_account_text" = "Zaten hesabın var mı? ";
+"success_title" = "Başarılı";
+"signup_success_message" = "Kayıt işleminiz başarıyla tamamlandı. Giriş yapabilirsiniz.";
+"photo_selected" = "Profil fotoğrafı seçildi";
+
+"past_event" = "Geçmiş etkinlik";
+"days_left" = "%d gün kaldı";
+"hours_left" = "%d saat kaldı";
+"minutes_left" = "%d saat kaldı";
+"starting_soon" = "Yakında başlıyor";
+"cluster_title" = "%d Etkinlik";
+"cluster_subtitle" = "Detayları görmek için tıklayın";
+
+"search_events" = "Etkinlik ara...";
+"categories" = "Kategoriler";
+"popular_events" = "Popüler Etkinlikler";
+"view_all" = "Tümünü Gör";
+"events_not_found_message" = "Etkinlik bulunamadı.";
+"events_not_found_submessage" = "Yakın bölgenizde etkinlik bulunamadı.";
+"no_popular_events_label" = "Yakında popüler etkinlik bulunamadı.";
+"no_popular_events_sublabel" = "Yeni bir etkinlik oluşturarak başlayabilirsin.";
+"recommended_for_you" = "Sizin İçin Önerilenler";
+"recommended_for_you_sublabel" = "İlgi alanlarınıza göre seçildi";
+"no_recommended_events_label" = "Henüz öneri yok!";
+"no_recommended_events_sublabel" = "Etkinliklere katılın, ilgi alanlarınızı keşfedelim.";
+"no_search_result_label" = "Arama sonucu bulunamadı.";
+"no_search_result_sublabel" = "Farklı anahtar kelimeler ile tekrar deneyin.";
+"discover_events" = "Etkinlikleri Keşfet";
+"event_map" = "Etkinlik Haritası";
+"discover" = "Keşfet";
+"welcome_name_surname" = "Hoş geldin %@! 👋";
+"data_parsing" = "Veri işlenirken sorun oluştu.";
+"authentication_error" = "Giriş yapmanız gerekiyor.";
+
+"all_category" = "Tümü";
+"music" = "Müzik";
+"meal" = "Yemek";
+"sports" = "Spor";
+"art" = "Sanat";
+"job" = "İş";
+"travel" = "Gezi";
+"education" = "Eğitim";
+"entertainment" = "Eğlence";
+"fitness" = "Fitness";
+"gaming" = "Gaming";
+
+"request_prefix" = "İstek:";
+"joined_prefix" = "Katıldı:";
+"approved_status" = "Onaylı";
+
+"create_event_title" = "Etkinlik Oluştur";
+"create_event_subtitle" = "Yeni bir etkinlik oluşturun ve insanlarla buluşun";
+"event_title_placeholder" = "Etkinlik başlığı";
+"event_description_placeholder" = "Etkinlik açıklaması...";
+"organizer_name_placeholder" = "Organizatör ismi";
+"contact_number_placeholder" = "İletişim numarası";
+"paid_event_label" = "Ücretli Etkinlik";
+"event_price_placeholder" = "Etkinlik ücreti (₺)";
+"select_location_placeholder" = "Etkinlik konumunu seçin";
+"participant_limit_placeholder" = "Katılımcı limiti (opsiyonel)";
+"add_event_photo_button" = "📷  Etkinlik Fotoğrafı Ekle";
+"create_event_button" = "Etkinlik Oluştur";
+"new_event_title" = "Yeni Etkinlik";
+"select_photo_title" = "Fotoğraf Seç";
+"select_photo_message" = "Nasıl fotoğraf eklemek istiyorsunuz?";
+"camera_option" = "Kamera";
+"photo_library_option" = "Fotoğraf Galerisi";
+"cancel_button" = "İptal";
+"fill_all_fields_with_photo" = "Lütfen tüm alanları doldurun ve etkinlik fotoğrafı seçin.";
+"event_updated_message" = "Etkinlik başarıyla güncellendi";
+"update_event_button" = "Etkinliği Güncelle";
+"edit_event_title" = "Etkinliği Düzenle";
+"category" = "Kategori";
+"select_category" = "Kategori Seç";
+"event_not_create" = "Etkinlik oluşturulamadı";
+"event_name_character_long" = "Etkinlik adı en az %d karakter olmalıdır";
+"event_description_character_long" = "Etkinlik açıklaması en az %d karakter olmalıdır";
+"organizer_name_character_long" = "Organizatör ismi en az %d karakter olmalıdır";
+"please_select_category" = "Lütfen bir kategori seçiniz";
+"event_date_future" = "Etkinlik tarihi gelecekte olmalıdır";
+"please_valid_location" = "Lütfen geçerli bir konum seçiniz";
+"please_enter_address" = "Lütfen bir adres giriniz";
+"please_enter_place_name" = "Lütfen bir mekan adı giriniz";
+
+"date_time_label" = "Tarih ve Saat";
+"select_date" = "Tarih Seç";
+"select_time" = "Saat Seç";
+"select" = "Seç";
+
+"search_location_placeholder" = "Konum ara...";
+"select_this_location_button" = "Bu Konumu Seç";
+"selected_location_default" = "Seçilen Konum";
+"location_services_disabled_title" = "Konum Servisleri Kapalı";
+"location_services_disabled_message" = "Mevcut konumunuzu kullanmak için lütfen konum servislerini açın.";
+"settings_button" = "Ayarlar";
+"select_location_title" = "Konum Seç";
+
+"total_stats" = "Toplam";
+"upcoming_stats" = "Yaklaşan";
+"past_stats" = "Geçmiş";
+"my_events_title" = "Etkinliklerim";
+"search_in_events_placeholder" = "Etkinliklerde ara...";
+"no_events_yet_label" = "Henüz etkinlik yok";
+"create_first_event_label" = "İlk etkinliğinizi oluşturmaya başlayın.";
+"edit_profile_button" = "Profili Düzenle";
+"my_account_title" = "Hesabım";
+"sign_out_button" = "Çıkış Yap";
+"sign_out_confirmation_message" = "Hesabınızdan çıkmak istediğinizden emin misiniz?";
+"delete_button" = "Sil";
+"view_participants_button" = "Katılımcıları Gör";
+"view_details_button" = "Detayları Gör";
+"delete_event_title" = "Etkinliği Sil";
+"delete_event_confirmation_message" = "'%@' etkinliğini silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.";
+"user_error_title" = "Kullanıcı Hatası";
+"event_error_title" = "Etkinlik Hatası";
+"event_deleted_success_message" = "Etkinlik başarıyla silindi.";
+
+"area_info_format" = "Bu alanda %d etkinlik • ~%d km çap";
+
+"all_events" = "Tümü";
+"upcoming_events" = "Yaklaşan";
+"past_events" = "Geçmiş";
+
+"event_description_title" = "Etkinlik Açıklaması";
+"location_title" = "Konum";
+"organizer_label" = "Organizatör: %@";
+"price_format" = "%d ₺";
+"free_event" = "Ücretsiz";
+
+"get_directions_button" = "Yol Tarifi Al";
+"join_event_button" = "Katılım Sağla";
+"your_event_label" = "Etkinlik size ait";
+"contact_whatsapp_button" = "WhatsApp ile İletişime Geç";
+"send_join_request_button" = "Katılım İsteği Gönder";
+"cancel_request_button" = "İsteği İptal Et";
+"leave_event_button" = "Katılımdan Ayrıl";
+"capacity_full_label" = "Kapasite Doldu";
+"send_button" = "Gönder";
+"leave_button" = "Ayrıl";
+"dismiss_button" = "Vazgeç";
+"go_to_app_store_button" = "App Store'a Git";
+
+"request_sent_title" = "İstek Gönderildi";
+"request_cancelled_title" = "İstek İptal Edildi";
+"left_event_title" = "Ayrıldınız";
+"join_request_title" = "Katılım İsteği";
+"cancel_request_title" = "İsteği İptal Et";
+"leave_event_title" = "Etkinlikten Ayrıl";
+"whatsapp_not_found_title" = "WhatsApp Bulunamadı";
+
+"request_sent_message" = "Katılım isteğiniz etkinlik sahibine iletilmiştir. Onay bekliyor.";
+"request_cancelled_message" = "Katılım isteğiniz iptal edilmiştir.";
+"left_event_message" = "Etkinlikten ayrılmanız onaylanmıştır.";
+"cancel_request_confirmation_message" = "Katılım isteğinizi iptal etmek istediğinizi onaylıyor musunuz?";
+"leave_event_confirmation_message" = "Bu etkinlikten ayrılmak istediğinizi onaylıyor musunuz?";
+"whatsapp_not_found_message" = "WhatsApp uygulaması yüklü değil. App Store'dan indirmek ister misiniz?";
+"whatsapp_error_message" = "WhatsApp açılırken bir hata oluştu. Lütfen organizatörü doğrudan arayınız: %@";
+
+"participant_count_with_limit" = "%d/%d katılımcı";
+"participant_count_unlimited" = "%d katılımcı (sınırsız)";
+
+"join_event_confirmation_with_limit" = "Bu etkinliğe katılım isteği göndermek istediğinizi onaylıyor musunuz?\n\nMevcut katılımcı: %d/%d";
+"join_event_confirmation_unlimited" = "Bu etkinliğe katılım isteği göndermek istediğinizi onaylıyor musunuz?\n\nMevcut katılımcı: %d";
+
+"whatsapp_message_format" = "Merhaba! '%@' etkinliği hakkında bilgi almak istiyorum.";
+
+"cancel_request_action" = "İptal Et";
+
+"user_not_authenticated_error" = "Giriş yapmanız gerekmektedir";
+"event_not_found_error" = "Etkinlik bulunamadı";
+"event_capacity_full_error" = "Etkinlik katılımcı kapasitesi dolmuştur";
+"request_already_pending_error" = "Zaten bekleyen bir katılım isteğiniz var";
+"unknown_error" = "Bilinmeyen bir hata oluştu";
+
+"notification_wants_to_join" = "Etkinliğe katılmak istiyor";
+"notification_left_event" = "Etkinlikten ayrıldı";
+
+"notification_delete_error" = "Bildirim silme hatası";
+"notification_could_not_delete" = "Bildirim silinemedi";
+"notification_deleted_success" = "Katılım isteği bildirimi başarıyla silindi";
+"event_listener_error" = "Event listener error";
+
+"participated_events_title" = "Katıldıklarım";
+"participated_events_header" = "Katıldığım Etkinlikler";
+
+"search_participated_events_placeholder" = "Etkinliklerimde ara...";
+
+"search_no_results_message" = "'%@' için etkinlik bulunamadı.\nFarklı anahtar kelimeler deneyebilirsin.";
+
+"no_participated_events_all_label" = "Henüz Katıldığın Etkinlik Yok";
+"no_participated_events_all_message" = "Yeni etkinliklere katılmaya başla!";
+
+"no_participated_events_upcoming_label" = "Yaklaşan Etkinlik Yok";
+"no_participated_events_upcoming_message" = "Yeni etkinliklere katılmaya başla!";
+
+"no_participated_events_past_label" = "Geçmiş Etkinlik Yok";
+"no_participated_events_past_message" = "Yeni etkinliklere katılmaya başla!";
+
+"days_later" = "%d gün sonra";
+"hours_later" = "%d saat sonra";
+"very_soon" = "Çok yakında";
+
+"days_ago" = "%d gün önce";
+"today" = "Bugün";
+
+"popular_events_title" = "Popüler Etkinlikler";
+
+"nearby_events_filter" = "Yakınımdaki";
+"all_events_filter" = "Tümü";
+
+"no_nearby_events_label" = "Yakınınızda etkinlik bulunamadı";
+"no_nearby_events_sublabel" = "Yakınınızda etkinlik yok. Tüm etkinlikleri görmek için 'Tümü' sekmesine geçin.";
+
+"location_permission_required_title" = "Konum İzni Gerekli";
+"location_permission_required_message" = "Yakınındaki etkinlikleri görmek için konum iznine ihtiyaç var.";
+"go_to_settings" = "Ayarlara Git";
+
+"event_management_title" = "Etkinlik Yönetimi";
+
+"participants_segment" = "Katılımcılar";
+"pending_requests_segment" = "Bekleyen İstekler";
+
+"participants_label" = "Katılımcılar";
+"participant_stats_title" = "Katılımcı";
+
+"search_participant_placeholder" = "Katılımcı ara...";
+
+"edit_button" = "Düzenle";
+"share_button" = "Paylaş";
+"approve_button" = "Onayla";
+"reject_button" = "Reddet";
+"remove_button" = "Çıkar";
+"close_button" = "Kapat";
+
+"remove_action" = "Çıkar";
+"contact_action" = "İletişim";
+"approve_action" = "Onayla";
+"reject_action" = "Reddet";
+
+"sort_title" = "Sırala";
+"sort_name_asc" = "İsme Göre (A-Z)";
+"sort_name_desc" = "İsme Göre (Z-A)";
+"sort_date_desc" = "Katılım Tarihine Göre (Yeni)";
+"sort_date_asc" = "Katılım Tarihine Göre (Eski)";
+
+"no_participants_yet" = "Henüz katılımcı yok";
+"no_pending_requests" = "Bekleyen istek yok";
+
+"share_event_text" = "🎉 %@\n\n📅 %@\n📍 %@\n\n%@\n\nKatılmak için MeetUpGo uygulamasını indirin!";
+
+"contact_title" = "İletişim";
+"contact_message" = "Nasıl iletişime geçmek istersiniz?";
+"phone_option" = "Telefon";
+"email_option" = "E-posta";
+
+"participant_details_message" = "📧 %@\n📱 %@\n📅 Katılım: %@";
+"pending_request_details_message" = "📧 %@\n📱 %@\n\nBu kullanıcının katılım isteğini onaylamak ister misiniz?";
+
+"approve_request_title" = "Katılım İsteğini Onayla";
+"approve_request_message" = "%@ etkinliğe katılabilecektir. Onaylıyor musunuz?";
+
+"reject_request_title" = "Katılım İsteğini Reddet";
+"reject_request_message" = "%@ adlı kullanıcının katılım isteği reddedilecektir. Emin misiniz?";
+
+"remove_participant_title" = "Katılımcıyı Çıkar";
+"remove_participant_message" = "%@ etkinlikten çıkarılacaktır. Emin misiniz?";
+
+"participant_approved_message" = "%@ etkinliğe kabul edildi.";
+"participant_rejected_message" = "%@ adlı kullanıcının katılım isteği reddedildi.";
+"participant_removed_message" = "%@ etkinlikten çıkarıldı.";
+
+"pending_requests_load_error" = "Bekleyen istekler yüklenemedi: %@";
+"approval_capacity_full_error" = "Etkinlik katılımcı kapasitesi dolmuştur. Katılım isteği onaylanamadı.";
+"approval_participant_not_found_error" = "Katılım isteği bulunamadı.";
+"approval_failed_error" = "Onaylama işlemi başarısız: %@";
+"rejection_failed_error" = "Reddetme işlemi başarısız: %@";
+
+"pending_request_not_found_error" = "Bekleyen istek bulunamadı";
+
+"notification_request_approved" = "Katılım isteğiniz onaylandı";
+"notification_request_rejected" = "Katılım isteğiniz reddedildi";
+
+"capacity" = "kapasite";
+"full" = "dolu";
+
+"progress_filled_percentage" = "%.0f%% dolu";
+"progress_unlimited" = "Sınırsız";
+
+"notifications_title" = "Bildirimlerim";
+"notifications_header_title" = "Etkinlik Bildirimleri";
+
+"notifications_requests_segment" = "İstekler";
+"notifications_approvals_segment" = "Onaylar";
+"notifications_other_segment" = "Diğer";
+
+"search_notifications_placeholder" = "Bildirimlerimde ara...";
+
+"no_notifications_label" = "Henüz bildirim yok";
+"no_notifications_sublabel" = "Yeni bildirimler burada görünecek";
+
+"no_search_results_label" = "Sonuç bulunamadı";
+"no_search_results_sublabel" = "Arama kriterlerinize uygun bildirim bulunamadı";
+
+"notification_error_title" = "Bir sorun oluştu!";
+"event_load_failed_message" = "Etkinlik bilgileri yüklenemedi: %@";
+
+"notification_approved_message" = "%@, '%@' etkinliğine katılımınızı onayladı.";
+"notification_request_message" = "%@, '%@' etkinliğinize katılmak istiyor.";
+"notification_left_message" = "%@, '%@' etkinliğinizden ayrıldı.";
+"notification_reject_message" = "%@, '%@' etkinliğine katılım isteğinizi reddetti.";
+
+"home_tab" = "Anasayfa";
+"joined_tab" = "Katılımlar";
+"notifications_tab" = "Bildirimler";
+"profile_tab" = "Profil";
+
+"update_button_text" = "Güncelle";
+"change_image_button_text" = "Profil fotoğrafını değiştir";
+
+"name_length" = "Adınız en az %d karakter olmalıdır.";
+"surname_length" = "Soyadınız en az %d karakter olmalıdır.";
+"update_error" = "Bilgileriniz güncellenirken bir sorun oluştu.";
+"profile_update_success" = "Profiliniz başarıyla güncellendi.";
+
+"verify_email_title" = "E-postanızı Doğrulayın";
+"verification_sent_to" = "Doğrulama bağlantısını şu adrese gönderdik:\n%@";
+"check_email" = "Lütfen e-postanızı kontrol edin";
+"check_verification" = "E-postamı Doğruladım";
+"resend_email" = "Doğrulama E-postasını Tekrar Gönder";
+"change_email" = "E-posta Adresini Değiştir";
+"wait" = "Lütfen Bekleyin";
+"resend_cooldown" = "Lütfen tekrar göndermeden önce %d saniye bekleyin";
+"delete_account_warning" = "Bu işlem mevcut hesabı silecektir. Devam edilsin mi?";
+"cancel" = "İptal";
+"continue" = "Devam Et";
+"not_verified" = "Doğrulanmadı";
+"email_not_verified_yet" = "Lütfen önce e-postanızı doğrulayın. Gelen kutunuzu ve spam klasörünüzü kontrol edin.";
+"verification_email_resent" = "Doğrulama e-postası tekrar gönderildi. Lütfen gelen kutunuzu kontrol edin.";
+"registration_complete" = "Kayıt başarıyla tamamlandı!";
+"resend_in_seconds" = "%d saniye içinde tekrar gönder";
+
+"email_not_verified" = "Lütfen önce e-postanızı doğrulayın";

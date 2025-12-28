@@ -1,0 +1,370 @@
+"sign_in_button" = "Sign In";
+"welcome_title" = "Welcome to MeetUpGo";
+"login_subtitle" = "Sign in to your account";
+"password_placeholder" = "Password";
+"no_account_text" = "Don't have an account? ";
+"sign_up_button" = "Sign Up";
+"error_title" = "Error";
+"fill_all_fields" = "Please fill in all fields.";
+"ok_button" = "OK";
+"try_again" = "Try Again";
+"invalid_email_error" = "Invalid email format";
+"wrong_password_error" = "Incorrect password";
+"user_not_found_error" = "User not found";
+"network_error" = "Please check your internet connection.";
+"password_too_short" = "Password must be at least %d characters long.";
+"unknown_login_error" = "An unknown error occurred.";
+
+"email_already_in_use" = "This email address is already in use.";
+"weak_password" = "The password is too weak. It must be at least %d characters long.";
+"invalid_phone_number" = "You entered an invalid or incomplete phone number.";
+"image_upload_failed" = "The photo could not be uploaded.";
+"user_creation_failed" = "User profile could not be created.";
+"create_account" = "Create Account";
+"photo_hint" = "Tap to add a profile photo";
+"name_placeholder" = "Name";
+"surname_placeholder" = "Surname";
+"phone_number" = "Phone (XXX XXX XX XX)";
+"phone_number_placeholder" = "Phone";
+"have_account_text" = "Already have an account? ";
+"success_title" = "Success";
+"signup_success_message" = "Your registration has been successfully completed. You can now log in.";
+"photo_selected" = "Profile photo selected";
+
+"past_event" = "Past Event";
+"days_left" = "%d days left";
+"hours_left" = "%d hours left";
+"minutes_left" = "%d minutes left";
+"starting_soon" = "Starting soon";
+"cluster_title" = "%d Events";
+"cluster_subtitle" = "Tap to view details";
+
+"search_events" = "Search events...";
+"categories" = "Categories";
+"popular_events" = "Popular Events";
+"view_all" = "View All";
+"events_not_found_message" = "No events found.";
+"events_not_found_submessage" = "No events found in your area.";
+"no_popular_events_label" = "No popular events yet.";
+"no_popular_events_sublabel" = "Start by creating a new event.";
+"recommended_for_you" = "Recommended for You";
+"recommended_for_you_sublabel" = "Selected based on your interests";
+"no_recommended_events_label" = "No recommendations yet!";
+"no_recommended_events_sublabel" = "Join events to help us discover your interests.";
+"no_search_result_label" = "No search results found.";
+"no_search_result_sublabel" = "Try again with different keywords.";
+"discover_events" = "Discover Events";
+"event_map" = "Event Map";
+"discover" = "Discover";
+"welcome_name_surname" = "Welcome %@! 👋";
+"data_parsing" = "An error occurred while processing data.";
+"authentication_error" = "You need to log in.";
+
+"all_category" = "All";
+"music" = "Music";
+"meal" = "Meal";
+"sports" = "Sports";
+"art" = "Art";
+"job" = "Job";
+"travel" = "Travel";
+"education" = "Education";
+"entertainment" = "Entertainment";
+"fitness" = "Fitness";
+"gaming" = "Gaming";
+
+"request_prefix" = "Request:";
+"joined_prefix" = "Joined:";
+"approved_status" = "Approved";
+
+"create_event_title" = "Create Event";
+"create_event_subtitle" = "Create a new event and meet with people";
+"event_title_placeholder" = "Event title";
+"event_description_placeholder" = "Event description...";
+"organizer_name_placeholder" = "Organizer name";
+"contact_number_placeholder" = "Contact number";
+"paid_event_label" = "Paid Event";
+"event_price_placeholder" = "Event fee (₺)";
+"select_location_placeholder" = "Select event location";
+"participant_limit_placeholder" = "Participant limit (optional)";
+"add_event_photo_button" = "📷  Add Event Photo";
+"create_event_button" = "Create Event";
+"new_event_title" = "New Event";
+"select_photo_title" = "Select Photo";
+"select_photo_message" = "How would you like to add a photo?";
+"camera_option" = "Camera";
+"photo_library_option" = "Photo Library";
+"cancel_button" = "Cancel";
+"fill_all_fields_with_photo" = "Please fill in all fields and select an event photo.";
+"event_updated_message" = "Event successfully updated";
+"update_event_button" = "Update Event";
+"edit_event_title" = "Edit Event";
+"category" = "Category";
+"select_category" = "Select Category";
+"event_not_create" = "The event could not be created";
+"event_name_character_long" = "The event name must be at least %d characters long.";
+"event_description_character_long" = "The event description must be at least %d characters long.";
+"organizer_name_character_long" = "The organizer name must be at least %d characters long.";
+"please_select_category" = "Please select a category";
+"event_date_future" = "The event date must be in the future.";
+"please_valid_location" = "Lütfen geçerli bir konum seçiniz";
+"please_enter_address" = "Please enter an address";
+"please_enter_place_name" = "Please enter a place name";
+
+"date_time_label" = "Date and Time";
+"select_date" = "Select Date";
+"select_time" = "Select Time";
+"select" = "Select";
+
+"search_location_placeholder" = "Search location...";
+"select_this_location_button" = "Select This Location";
+"selected_location_default" = "Selected Location";
+"location_services_disabled_title" = "Location Services Disabled";
+"location_services_disabled_message" = "Please enable location services to use your current location.";
+"settings_button" = "Settings";
+"select_location_title" = "Select Location";
+
+"total_stats" = "Total";
+"upcoming_stats" = "Upcoming";
+"past_stats" = "Past";
+"my_events_title" = "My Events";
+"search_in_events_placeholder" = "Search in events...";
+"no_events_yet_label" = "No events yet";
+"create_first_event_label" = "Start creating your first event.";
+"edit_profile_button" = "Edit Profile";
+"my_account_title" = "My Account";
+"sign_out_button" = "Sign Out";
+"sign_out_confirmation_message" = "Are you sure you want to sign out of your account?";
+"delete_button" = "Delete";
+"view_participants_button" = "View Participants";
+"view_details_button" = "View Details";
+"delete_event_title" = "Delete Event";
+"delete_event_confirmation_message" = "Are you sure you want to delete '%@' event? This action cannot be undone.";
+"user_error_title" = "User Error";
+"event_error_title" = "Event Error";
+"event_deleted_success_message" = "Event successfully deleted.";
+
+"area_info_format" = "%d events in this area • ~%d km diameter";
+
+"all_events" = "All";
+"upcoming_events" = "Upcoming";
+"past_events" = "Past";
+
+"event_description_title" = "Event Description";
+"location_title" = "Location";
+"organizer_label" = "Organizer: %@";
+"price_format" = "%d ₺";
+"free_event" = "Free";
+
+"get_directions_button" = "Get Directions";
+"join_event_button" = "Join Event";
+"your_event_label" = "This event is yours";
+"contact_whatsapp_button" = "Contact via WhatsApp";
+"send_join_request_button" = "Send Join Request";
+"cancel_request_button" = "Cancel Request";
+"leave_event_button" = "Leave Event";
+"capacity_full_label" = "Capacity Full";
+"send_button" = "Send";
+"leave_button" = "Leave";
+"dismiss_button" = "Cancel";
+"go_to_app_store_button" = "Go to App Store";
+
+"request_sent_title" = "Request Sent";
+"request_cancelled_title" = "Request Cancelled";
+"left_event_title" = "You Left";
+"join_request_title" = "Join Request";
+"cancel_request_title" = "Cancel Request";
+"leave_event_title" = "Leave Event";
+"whatsapp_not_found_title" = "WhatsApp Not Found";
+
+"request_sent_message" = "Your join request has been sent to the event organizer. Awaiting approval.";
+"request_cancelled_message" = "Your join request has been cancelled.";
+"left_event_message" = "You have successfully left the event.";
+"cancel_request_confirmation_message" = "Are you sure you want to cancel your join request?";
+"leave_event_confirmation_message" = "Are you sure you want to leave this event?";
+"whatsapp_not_found_message" = "WhatsApp is not installed. Would you like to download it from the App Store?";
+"whatsapp_error_message" = "An error occurred while opening WhatsApp. Please contact the organizer directly: %@";
+
+"participant_count_with_limit" = "%d/%d participants";
+"participant_count_unlimited" = "%d participants (unlimited)";
+
+"join_event_confirmation_with_limit" = "Do you want to send a join request for this event?\n\nCurrent participants: %d/%d";
+"join_event_confirmation_unlimited" = "Do you want to send a join request for this event?\n\nCurrent participants: %d";
+
+"whatsapp_message_format" = "Hello! I'd like to get more information about the '%@' event.";
+
+"cancel_request_action" = "Cancel";
+
+"user_not_authenticated_error" = "You must be logged in";
+"event_not_found_error" = "Event not found";
+"event_capacity_full_error" = "The event has reached its participant capacity";
+"request_already_pending_error" = "You already have a pending join request";
+"unknown_error" = "An unknown error occurred";
+
+"notification_wants_to_join" = "wants to join the event";
+"notification_left_event" = "has left the event";
+
+"notification_delete_error" = "Notification deletion error";
+"notification_could_not_delete" = "The notification could not be deleted";
+"notification_deleted_success" = "Join request notification successfully deleted";
+"event_listener_error" = "Event listener error";
+
+"participated_events_title" = "My Participations";
+"participated_events_header" = "Events I Participated In";
+
+"search_participated_events_placeholder" = "Search in my events...";
+
+"search_no_results_message" = "No events found for '%@'.\nTry different keywords.";
+
+"no_participated_events_all_label" = "No Events Joined Yet";
+"no_participated_events_all_message" = "Start joining new events!";
+
+"no_participated_events_upcoming_label" = "No Upcoming Events";
+"no_participated_events_upcoming_message" = "Start joining new events!";
+
+"no_participated_events_past_label" = "No Past Events";
+"no_participated_events_past_message" = "Start joining new events!";
+
+"days_later" = "in %d days";
+"hours_later" = "in %d hours";
+"very_soon" = "Very soon";
+
+"days_ago" = "%d days ago";
+"today" = "Today";
+
+"popular_events_title" = "Popular Events";
+
+"nearby_events_filter" = "Nearby";
+"all_events_filter" = "All";
+
+"no_nearby_events_label" = "No events found nearby";
+"no_nearby_events_sublabel" = "There are no events near you. Switch to the 'All' tab to see all events.";
+
+"location_permission_required_title" = "Location Permission Required";
+"location_permission_required_message" = "Location permission is needed to view nearby events.";
+"go_to_settings" = "Go to Settings";
+
+"event_management_title" = "Event Management";
+
+"participants_segment" = "Participants";
+"pending_requests_segment" = "Pending Requests";
+
+"participants_label" = "Participants";
+"participant_stats_title" = "Participant";
+
+"search_participant_placeholder" = "Search participant...";
+
+"edit_button" = "Edit";
+"share_button" = "Share";
+"approve_button" = "Approve";
+"reject_button" = "Reject";
+"remove_button" = "Remove";
+"close_button" = "Close";
+
+"remove_action" = "Remove";
+"contact_action" = "Contact";
+"approve_action" = "Approve";
+"reject_action" = "Reject";
+
+"sort_title" = "Sort";
+"sort_name_asc" = "By Name (A-Z)";
+"sort_name_desc" = "By Name (Z-A)";
+"sort_date_desc" = "By Join Date (Newest)";
+"sort_date_asc" = "By Join Date (Oldest)";
+
+"no_participants_yet" = "No participants yet";
+"no_pending_requests" = "No pending requests";
+
+"share_event_text" = "🎉 %@\n\n📅 %@\n📍 %@\n\n%@\n\nDownload the MeetUpGo app to join!";
+
+"contact_title" = "Contact";
+"contact_message" = "How would you like to get in touch?";
+"phone_option" = "Phone";
+"email_option" = "Email";
+
+"participant_details_message" = "📧 %@\n📱 %@\n📅 Joined: %@";
+"pending_request_details_message" = "📧 %@\n📱 %@\n\nWould you like to approve this user's join request?";
+
+"approve_request_title" = "Approve Join Request";
+"approve_request_message" = "%@ will be allowed to join the event. Do you approve?";
+
+"reject_request_title" = "Reject Join Request";
+"reject_request_message" = "The join request from %@ will be rejected. Are you sure?";
+
+"remove_participant_title" = "Remove Participant";
+"remove_participant_message" = "%@ will be removed from the event. Are you sure?";
+
+"participant_approved_message" = "%@ has been approved to join the event.";
+"participant_rejected_message" = "%@'s join request has been rejected.";
+"participant_removed_message" = "%@ has been removed from the event.";
+
+"pending_requests_load_error" = "Failed to load pending requests: %@";
+"approval_capacity_full_error" = "The event participant capacity is full. Join request could not be approved.";
+"approval_participant_not_found_error" = "Join request not found.";
+"approval_failed_error" = "Approval failed: %@";
+"rejection_failed_error" = "Rejection failed: %@";
+
+"pending_request_not_found_error" = "Pending request not found";
+
+"notification_request_approved" = "Your participation request has been approved";
+"notification_request_rejected" = "Your participation request has been rejected";
+
+"capacity" = "capacity";
+"full" = "full";
+
+"progress_filled_percentage" = "%.0f%% full";
+"progress_unlimited" = "Unlimited";
+
+"notifications_title" = "My Notifications";
+"notifications_header_title" = "Event Notifications";
+
+"notifications_requests_segment" = "Requests";
+"notifications_approvals_segment" = "Approvals";
+"notifications_other_segment" = "Other";
+
+"search_notifications_placeholder" = "Search in my notifications...";
+
+"no_notifications_label" = "No notifications yet";
+"no_notifications_sublabel" = "New notifications will appear here";
+
+"no_search_results_label" = "No results found";
+"no_search_results_sublabel" = "No notifications match your search criteria";
+
+"notification_error_title" = "Something went wrong!";
+"event_load_failed_message" = "Failed to load event details: %@";
+
+"notification_approved_message" = "%@ has approved your participation in the '%@' event.";
+"notification_request_message" = "%@ wants to join your '%@' event.";
+"notification_left_message" = "%@ has left your '%@' event.";
+"notification_reject_message" = "%@ has rejected your participation in the '%@' event.";
+
+"home_tab" = "Home";
+"joined_tab" = "Joined";
+"notifications_tab" = "Notifications";
+"profile_tab" = "Profile";
+
+"update_button_text" = "Update";
+"change_image_button_text" = "Change your profile photo";
+
+"name_length" = "Your name must be at least %d characters long.";
+"surname_length" = "Your surname must be at least %d characters long.";
+"update_error" = "An error occurred while updating your information.";
+"profile_update_success" = "Your profile has been successfully updated.";
+
+"verify_email_title" = "Verify Your Email";
+"verification_sent_to" = "We have sent a verification link to:\n%@";
+"check_email" = "Please check your email";
+"check_verification" = "I Have Verified My Email";
+"resend_email" = "Resend Verification Email";
+"change_email" = "Change Email Address";
+"wait" = "Please Wait";
+"resend_cooldown" = "Please wait %d seconds before resending";
+"delete_account_warning" = "This action will delete your current account. Do you want to continue?";
+"cancel" = "Cancel";
+"continue" = "Continue";
+"not_verified" = "Not Verified";
+"email_not_verified_yet" = "Please verify your email first. Check your inbox and spam folder.";
+"verification_email_resent" = "Verification email has been resent. Please check your inbox.";
+"registration_complete" = "Registration completed successfully!";
+"resend_in_seconds" = "Resend in %d seconds";
+
+"email_not_verified" = "Please verify your email first";
